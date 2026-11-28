@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.home">CoreGrid — Data Center Community</title>
+  <meta name="description" content="CoreGrid is a community for the people who design, build and operate data centers.">
+  <meta name="theme-color" content="#04070d">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- ============ HERO / INTERACTIVE GLOBE ============ -->
+    <section class="hero" id="top">
+      <canvas id="globe" aria-label="Interactive globe of data center locations"></canvas>
+      <div class="dc-tip" id="dc-tip" role="status" aria-live="polite"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow"><i class="led"></i><span data-i18n="hero.eyebrow"></span></span>
+        <h1><span data-i18n="hero.t1"></span><br><span class="grad" data-i18n="hero.t2"></span></h1>
+        <p class="lead" data-i18n="hero.lead"></p>
+        <div class="cta-row">
+          <a href="contact.html" class="btn btn-light"><span data-i18n="hero.cta"></span><span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </div>
+        <div class="hero-hint"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11V5a2 2 0 1 1 4 0v5m0-1a2 2 0 1 1 4 0v2m0-1a2 2 0 1 1 4 0v4a7 7 0 0 1-7 7h-1.5a7 7 0 0 1-5.6-2.8L4 14.5a2 2 0 0 1 3-2.6L9 14"/></svg><span data-i18n="hero.hint"></span></div>
+        <div class="hero-stats">
+          <div><strong>2,400+</strong><span data-i18n="hero.s1"></span></div>
+          <div><strong>38</strong><span data-i18n="hero.s2"></span></div>
+          <div><strong>120+</strong><span data-i18n="hero.s3"></span></div>
+          <div><strong>65</strong><span data-i18n="hero.s4"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTNERS MARQUEE ============ -->
+    <section class="section-sm" aria-label="Partners">
+      <div class="container">
+        <p class="kicker" style="justify-content:center;display:flex;margin-bottom:28px" data-i18n="partners.label"></p>
+        <div class="marquee"><div class="marquee-track">
+          <span>NorthRack</span><span>VoltEdge</span><span>Silk Road Cloud</span><span>CoolStream</span><span>TierPoint Labs</span><span>Aral Power</span><span>FiberNova</span><span>Samarkand DC</span>
+          <span>NorthRack</span><span>VoltEdge</span><span>Silk Road Cloud</span><span>CoolStream</span><span>TierPoint Labs</span><span>Aral Power</span><span>FiberNova</span><span>Samarkand DC</span>
+        </div></div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DO ============ -->
+    <section class="section" id="what">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker" data-i18n="what.kicker"></span>
+          <h2 data-i18n="what.title"></h2>
+          <p data-i18n="what.lead"></p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2"/><path d="M8 7h7M8 11h5"/></svg></div><h3 data-i18n="what.c1t"></h3><p data-i18n="what.c1d"></p></article>
+          <article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5.5 4.8"/></svg></div><h3 data-i18n="what.c2t"></h3><p data-i18n="what.c2d"></p></article>
+          <article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8.5 13 7 21l5-3 5 3-1.5-8"/></svg></div><h3 data-i18n="what.c3t"></h3><p data-i18n="what.c3d"></p></article>
+          <article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div><h3 data-i18n="what.c4t"></h3><p data-i18n="what.c4d"></p></article>
+          <article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 16-10-1 12-5 16-10 16"/><path d="M4 21c3-4 6-7 10-9"/></svg></div><h3 data-i18n="what.c5t"></h3><p data-i18n="what.c5d"></p></article>
+          <article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3 data-i18n="what.c6t"></h3><p data-i18n="what.c6d"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS BAND ============ -->
+    <section class="stats-band" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="section-head reveal" style="padding-top:70px;margin-bottom:10px">
+          <span class="kicker" data-i18n="stats.kicker"></span>
+          <h2 id="stats-title" data-i18n="stats.title"></h2>
+        </div>
+      </div>
+      <div class="container stats-grid">
+        <div class="stat"><div class="leds"><i></i><i></i><i></i></div><div class="num" data-count="14200" data-suffix="h">0</div><div class="lbl" data-i18n="stats.n1"></div></div>
+        <div class="stat"><div class="leds"><i></i><i></i><i></i></div><div class="num" data-count="86" data-suffix="%">0</div><div class="lbl" data-i18n="stats.n2"></div></div>
+        <div class="stat"><div class="leds"><i></i><i></i><i></i></div><div class="num" data-count="1.31" data-decimals="2">0</div><div class="lbl" data-i18n="stats.n3"></div></div>
+        <div class="stat"><div class="leds"><i></i><i></i><i></i></div><div class="num" data-count="312">0</div><div class="lbl" data-i18n="stats.n4"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ MISSION ============ -->
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <span class="kicker" data-i18n="mission.kicker"></span>
+          <h2 class="h2" data-i18n="mission.title"></h2>
+          <p style="color:var(--muted);margin-top:18px;font-size:1.05rem" data-i18n="mission.lead"></p>
+          <ul class="list-check">
+            <li data-i18n="mission.l1"></li>
+            <li data-i18n="mission.l2"></li>
+            <li data-i18n="mission.l3"></li>
+            <li data-i18n="mission.l4"></li>
+          </ul>
+          <a href="about.html" class="btn btn-ghost" style="margin-top:30px"><span data-i18n="mission.link"></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="rack reveal" aria-hidden="true">
+          <div class="rack-top"><span>RACK A-07 · TAS-01</span><b>● ONLINE</b></div>
+          <div class="unit"><span class="dots"><i></i><i></i><i></i></span>CORE-SW-01<span class="bar"><span style="--a:40%;--b:72%"></span></span><span class="val">10G</span></div>
+          <div class="unit"><span class="dots"><i></i><i></i><i></i></span>GPU-NODE-12<span class="bar"><span style="--a:60%;--b:96%"></span></span><span class="val">38 kW</span></div>
+          <div class="unit"><span class="dots"><i></i><i></i><i></i></span>STOR-ARR-03<span class="bar"><span style="--a:30%;--b:64%"></span></span><span class="val">2.1 PB</span></div>
+          <div class="unit"><span class="dots"><i></i><i></i><i></i></span>CRAH-UNIT-2<span class="bar"><span style="--a:20%;--b:55%"></span></span><span class="val">22 °C</span></div>
+          <div class="unit"><span class="dots"><i></i><i></i><i></i></span>UPS-B-MAIN<span class="bar"><span style="--a:50%;--b:80%"></span></span><span class="val">N+1</span></div>
+          <div class="unit"><span class="dots"><i></i><i></i><i></i></span>PDU-A-07<span class="bar"><span style="--a:35%;--b:70%"></span></span><span class="val">PUE 1.3</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EVENTS ============ -->
+    <section class="section" id="events" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker" data-i18n="events.kicker"></span>
+          <h2 data-i18n="events.title"></h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="card event reveal">
+            <div class="date"><strong>12</strong><span data-i18n="e1.month"></span></div>
+            <div style="margin-top:16px"><span class="tag" data-i18n="e1.type"></span></div>
+            <h3 data-i18n="e1.title"></h3><p data-i18n="e1.desc"></p>
+            <div class="meta"><span>◎ <span data-i18n="e1.loc"></span></span><span>◷ <span data-i18n="e1.time"></span></span></div>
+          </article>
+          <article class="card event reveal">
+            <div class="date"><strong>21</strong><span data-i18n="e2.month"></span></div>
+            <div style="margin-top:16px"><span class="tag green" data-i18n="e2.type"></span></div>
+            <h3 data-i18n="e2.title"></h3><p data-i18n="e2.desc"></p>
+            <div class="meta"><span>◎ <span data-i18n="e2.loc"></span></span><span>◷ <span data-i18n="e2.time"></span></span></div>
+          </article>
+          <article class="card event reveal">
+            <div class="date"><strong>08</strong><span data-i18n="e3.month"></span></div>
+            <div style="margin-top:16px"><span class="tag amber" data-i18n="e3.type"></span></div>
+            <h3 data-i18n="e3.title"></h3><p data-i18n="e3.desc"></p>
+            <div class="meta"><span>◎ <span data-i18n="e3.loc"></span></span><span>◷ <span data-i18n="e3.time"></span></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LATEST NEWS ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal" style="display:flex;justify-content:space-between;align-items:flex-end;max-width:none;gap:20px;flex-wrap:wrap">
+          <div><span class="kicker" data-i18n="news.kicker"></span><h2 data-i18n="news.title"></h2></div>
+          <a href="newsroom.html" class="btn btn-ghost"><span data-i18n="news.all"></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid-3" id="latest-news"></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker" data-i18n="q.kicker"></span>
+          <h2 data-i18n="q.title"></h2>
+        </div>
+        <div class="grid grid-3">
+          <figure class="card quote reveal"><p data-i18n="q1.text"></p><figcaption class="who"><span class="avatar">SN</span><div><b>Sardor N.</b><small data-i18n="q1.role"></small></div></figcaption></figure>
+          <figure class="card quote reveal"><p data-i18n="q2.text"></p><figcaption class="who"><span class="avatar">EK</span><div><b>Elena K.</b><small data-i18n="q2.role"></small></div></figcaption></figure>
+          <figure class="card quote reveal"><p data-i18n="q3.text"></p><figcaption class="who"><span class="avatar">DT</span><div><b>Dilnoza T.</b><small data-i18n="q3.role"></small></div></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band reveal">
+          <span class="eyebrow"><i class="led"></i>CoreGrid</span>
+          <h2 style="margin-top:18px" data-i18n="cta.title"></h2>
+          <p data-i18n="cta.lead"></p>
+          <a href="contact.html" class="btn btn-light"><span data-i18n="cta.btn"></span><span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/landmask.js"></script>
+  <script src="assets/js/datacenters.js"></script>
+  <script src="assets/js/globe.js"></script>
+</body>
+</html>

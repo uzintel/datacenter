@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.contact">Join Us — CoreGrid</title>
+  <meta name="description" content="Join the CoreGrid data center community or get in touch with our team.">
+  <meta name="theme-color" content="#04070d">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i class="led"></i><span data-i18n="c.kicker"></span></span>
+        <h1 data-i18n="c.title"></h1>
+        <p data-i18n="c.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:60px">
+      <div class="container contact-wrap">
+        <div class="card form reveal">
+          <form id="contact-form" novalidate>
+            <h2 style="font-size:1.5rem;letter-spacing:-0.02em;margin-bottom:22px" data-i18n="fm.title"></h2>
+            <div class="form-row">
+              <div class="field"><label for="f-name" data-i18n="fm.name"></label><input id="f-name" name="name" required autocomplete="name" data-i18n-ph="ph.name"></div>
+              <div class="field"><label for="f-email" data-i18n="fm.email"></label><input id="f-email" name="email" type="email" required autocomplete="email" data-i18n-ph="ph.email"></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label for="f-company" data-i18n="fm.company"></label><input id="f-company" name="company" autocomplete="organization" data-i18n-ph="ph.company"></div>
+              <div class="field"><label for="f-role" data-i18n="fm.role"></label><input id="f-role" name="role" autocomplete="organization-title" data-i18n-ph="ph.role"></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label for="f-country" data-i18n="fm.country"></label><input id="f-country" name="country" autocomplete="country-name" data-i18n-ph="ph.country"></div>
+              <div class="field"><label for="f-interest" data-i18n="fm.interest"></label>
+                <select id="f-interest" name="interest">
+                  <option value="member" data-i18n="fm.i1"></option>
+                  <option value="partner" data-i18n="fm.i2"></option>
+                  <option value="speaker" data-i18n="fm.i3"></option>
+                  <option value="volunteer" data-i18n="fm.i4"></option>
+                  <option value="press" data-i18n="fm.i5"></option>
+                  <option value="other" data-i18n="fm.i6"></option>
+                </select>
+              </div>
+            </div>
+            <div class="field"><label for="f-message" data-i18n="fm.message"></label><textarea id="f-message" name="message" required data-i18n-ph="ph.message"></textarea></div>
+            <label class="check"><input type="checkbox" name="consent" required><span data-i18n="fm.consent"></span></label>
+            <button class="btn btn-primary" type="submit"><span data-i18n="fm.submit"></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+          <div class="form-success" role="status">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></div>
+            <h3 style="font-size:1.4rem" data-i18n="fm.okTitle"></h3>
+            <p data-i18n="fm.okText"></p>
+            <button class="btn btn-ghost" style="margin-top:22px" type="button" id="form-again" data-i18n="fm.again"></button>
+          </div>
+        </div>
+
+        <aside style="display:grid;gap:20px">
+          <div class="card reveal">
+            <h3 style="margin-top:0;margin-bottom:16px" data-i18n="tiers.title"></h3>
+            <div class="card tier"><div><b data-i18n="tier1.n"></b><small data-i18n="tier1.d"></small></div><span class="price" data-i18n="tier1.p"></span></div>
+            <div class="card tier"><div><b data-i18n="tier2.n"></b><small data-i18n="tier2.d"></small></div><span class="price" data-i18n="tier2.p"></span></div>
+            <div class="card tier"><div><b data-i18n="tier3.n"></b><small data-i18n="tier3.d"></small></div><span class="price" data-i18n="tier3.p"></span></div>
+          </div>
+          <div class="card reveal">
+            <h3 style="margin-top:0;margin-bottom:16px" data-i18n="info.title"></h3>
+            <ul class="info-list">
+              <li><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><small data-i18n="info.email"></small><a href="mailto:hello@coregrid.community">hello@coregrid.community</a></div></li>
+              <li><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><div><small data-i18n="info.phone"></small><a href="tel:+998712000000">+998 71 200 00 00</a></div></li>
+              <li><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small data-i18n="info.office"></small><span data-i18n="info.addr"></span></div></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container" style="max-width:820px">
+        <div class="section-head center reveal"><h2 data-i18n="faq.title"></h2></div>
+        <details class="faq"><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
+        <details class="faq"><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
+        <details class="faq"><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
+        <details class="faq"><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
